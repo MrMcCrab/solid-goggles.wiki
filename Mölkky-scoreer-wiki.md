@@ -22,7 +22,7 @@ Add player button allows players to add players to the game, start game starts t
 
 ### Installation
 
-Download the .jar file and double click to run. MySQL server is not needed. 
+Download the .zip file and unzip it, double click Mölkky.jar to run the app. MySQL server is not needed. 
 
 
 
